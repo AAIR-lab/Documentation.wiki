@@ -1,5 +1,9 @@
 Ubuntu 14.04 is required
 
+**_If you require OpenRAVE, ensure that it is setup and running before installing ROS, due to conflicting dependencies._**
+
+
+
 Follow the instructions to install ROS
 http://wiki.ros.org/indigo/Installation/Ubuntu
 
