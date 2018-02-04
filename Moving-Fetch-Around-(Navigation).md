@@ -16,7 +16,7 @@ Once you are happy with the map save it by opening another terminal and running:
 
 2. The above process will generate a yaml file for configuraition and an associated pgm file that stores the map. You now need to specify the regions of the map where you do not want the robot to be in. This is called the keep-out region. To create the keep-out map, duplicate both the yaml and pgm file and edit the pgm image by blacking out the regions in the map(gimp image editor works well). You now have 4 files associated with mapping.
 
-3. Add the following to you launch file making sure all the paths are correct
+3. Add the following to you launch file to start the navigation node, making sure all the paths are correct
 ```
 <include file="/path/to/fetch_nav.launch" >
     <arg name="map_file" value="/path/to/map.yaml" />
