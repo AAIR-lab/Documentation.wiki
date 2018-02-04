@@ -1,7 +1,7 @@
 Fetch can be moved around using a pre-built map.
 
 **IMPORTANT:**
-Before you begin, Fetch can move quite fast giving you less time to react. The robot can be stopped in its tracks by holding down the deadman button on the control pad. Perfect this as things can go haywire.
+Before you begin, Fetch can move quite fast giving you less time to react. The robot can be stopped in its tracks by holding down the deadman button on the control pad. Perfect this **_before you begin_** as things can go haywire.
 
 Here is what you should do to set up navigation:
 
