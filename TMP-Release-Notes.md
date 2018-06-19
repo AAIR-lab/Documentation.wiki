@@ -1,4 +1,4 @@
-Input PDDL Domain File
+Input PDDL Domain File,
 Input PDDL Problem File
 
 Change Project directory in Config File
